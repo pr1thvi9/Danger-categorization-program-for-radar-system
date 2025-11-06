@@ -1,0 +1,56 @@
+
+#include<stdio.h>
+int main() 
+{
+ float r;
+printf("=========  DANGER CATEGORIZATION RADAR SYSTEM  ========= \n     Scanning sequence initiated... \n     Taking inputs from radar... \n     Enter the distance (kilometers) of suspected object from the safe site : ");
+scanf("%f",&r);
+printf("\n =======  ***SUSPECTED OBJECT TRACKED***  =======\n");
+if(r<=25){
+    printf("\n     🔴 CRITICAL THREAT - IMMINENT DANGER : A++");
+}
+else if(r<=100)
+ {
+     printf("\n     🟠 SEVERE THREAT - EXTREME DANGER  : A+");  
+         }
+else if(r<=400) 
+    {
+       printf("\n     🟡 HIGH THREAT - ELEVATED DANGER : A");
+        }
+        
+else if(r<=900)
+{
+printf("\n      🟣 MODERATE THREAT - PROXIMITY ALERT : B"); 
+}
+
+
+
+
+else if(r<=1500)
+{
+    printf("\n     🔵 LOW THREAT - CAUTION ADVISED : C");
+}
+
+
+
+
+else if(r<=2500)
+{
+    printf("\n    🟤 MINIMAL THREAT - MONITOR CLOSELY : D");
+}
+
+
+else if(r<=3500)
+{
+    printf("\n     🟢 NEGLIGIBLE THREAT - ROUTINE SURVEILLANCE: F");
+}
+
+
+
+
+else if(r>3500)
+{
+    printf("\n     ⚪ NO THREAT - SITE SAFE AND CLEAR: S \n     🔃 Continuing tracking ...");
+}
+return 0;
+}
